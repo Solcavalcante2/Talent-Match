@@ -1,0 +1,527 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #eef1f6;
+    min-height: 100vh;
+}
+
+/* ===== Card principal ===== */
+.card {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    background: #f7f9fc;
+    border-radius: 0;
+    overflow: hidden;
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== Barra superior ===== */
+.topbar {
+    background: #17265a;
+    padding: 18px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.topbar .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.topbar .logo-icon {
+    width: 38px;
+    height: 38px;
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.topbar .logo-icon svg {
+    width: 22px;
+    height: 22px;
+    stroke: #17265a;
+}
+
+.topbar h1 {
+    color: #ffffff;
+    font-size: 22px;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.topbar h1 span {
+    color: #2fd4c9;
+}
+
+.topbar .inicio {
+    color: #ffffff;
+    font-size: 14px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    opacity: 0.9;
+}
+
+.topbar .inicio svg {
+    width: 16px;
+    height: 16px;
+    stroke: #ffffff;
+}
+
+/* ===== Conteúdo (duas colunas) ===== */
+.conteudo {
+    display: flex;
+    flex: 1;
+}
+
+/* Coluna esquerda */
+.info-lateral {
+    flex: 0 0 320px;
+    padding: 60px 40px;
+    border-right: 1px solid #e2e6ee;
+}
+
+.info-lateral .icone-circulo {
+    width: 78px;
+    height: 78px;
+    border: 2px solid #17265a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.info-lateral .icone-circulo svg {
+    width: 34px;
+    height: 34px;
+    stroke: #17265a;
+}
+
+.info-lateral h2 {
+    color: #17265a;
+    font-size: 24px;
+    margin: 0 0 12px 0;
+    line-height: 1.3;
+    position: relative;
+    padding-bottom: 14px;
+}
+
+.info-lateral h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 3px;
+    background: #2fd4c9;
+    border-radius: 2px;
+}
+
+.info-lateral p {
+    color: #6b7280;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Coluna direita (formulário) */
+.form-lateral {
+    flex: 1;
+    padding: 60px 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.form-lateral form {
+    width: 100%;
+    max-width: 600px;
+}
+
+.campo {
+    margin-bottom: 22px;
+}
+
+.campo label {
+    display: block;
+    color: #17265a;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.campo .input-com-icone {
+    position: relative;
+}
+
+.campo input {
+    width: 100%;
+    padding: 13px 42px 13px 14px;
+    border: 1px solid #d7dce6;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #333;
+    background: #ffffff;
+}
+
+.campo input::placeholder {
+    color: #a3a9b7;
+}
+
+.campo input:focus {
+    outline: none;
+    border-color: #2fd4c9;
+}
+
+.campo .input-com-icone svg {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    stroke: #a3a9b7;
+    pointer-events: none;
+}
+
+/* ===== Botões ===== */
+.botoes {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.botoes button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.botoes button svg {
+    width: 16px;
+    height: 16px;
+}
+
+.btn-salvar {
+    background: #17265a;
+    color: #ffffff;
+    border: none;
+}
+
+.btn-salvar:hover {
+    background: #101c46;
+}
+
+.btn-salvar svg {
+    stroke: #ffffff;
+}
+
+.btn-voltar {
+    background: #ffffff;
+    color: #17265a;
+    border: 1px solid #d7dce6;
+}
+
+.btn-voltar:hover {
+    background: #f0f2f7;
+}
+
+.btn-voltar svg {
+    stroke: #17265a;
+}
+
+/* Responsivo */
+@media (max-width: 700px) {
+    .conteudo {
+        flex-direction: column;
+    }
+    .info-lateral {
+        border-right: none;
+        border-bottom: 1px solid #e2e6ee;
+    }
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #eef1f6;
+    min-height: 100vh;
+}
+
+/* ===== Card principal ===== */
+.card {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    background: #f7f9fc;
+    border-radius: 0;
+    overflow: hidden;
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== Barra superior ===== */
+.topbar {
+    background: #17265a;
+    padding: 18px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.topbar .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.topbar .logo-icon {
+    width: 38px;
+    height: 38px;
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.topbar .logo-icon svg {
+    width: 22px;
+    height: 22px;
+    stroke: #17265a;
+}
+
+.topbar h1 {
+    color: #ffffff;
+    font-size: 22px;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.topbar h1 span {
+    color: #2fd4c9;
+}
+
+.topbar .inicio {
+    color: #ffffff;
+    font-size: 14px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    opacity: 0.9;
+}
+
+.topbar .inicio svg {
+    width: 16px;
+    height: 16px;
+    stroke: #ffffff;
+}
+
+/* ===== Conteúdo (duas colunas) ===== */
+.conteudo {
+    display: flex;
+    flex: 1;
+}
+
+/* Coluna esquerda */
+.info-lateral {
+    flex: 0 0 320px;
+    padding: 60px 40px;
+    border-right: 1px solid #e2e6ee;
+}
+
+.info-lateral .icone-circulo {
+    width: 78px;
+    height: 78px;
+    border: 2px solid #17265a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.info-lateral .icone-circulo svg {
+    width: 34px;
+    height: 34px;
+    stroke: #17265a;
+}
+
+.info-lateral h2 {
+    color: #17265a;
+    font-size: 24px;
+    margin: 0 0 12px 0;
+    line-height: 1.3;
+    position: relative;
+    padding-bottom: 14px;
+}
+
+.info-lateral h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 3px;
+    background: #2fd4c9;
+    border-radius: 2px;
+}
+
+.info-lateral p {
+    color: #6b7280;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Coluna direita (formulário) */
+.form-lateral {
+    flex: 1;
+    padding: 60px 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.form-lateral form {
+    width: 100%;
+    max-width: 600px;
+}
+
+.campo {
+    margin-bottom: 22px;
+}
+
+.campo label {
+    display: block;
+    color: #17265a;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.campo .input-com-icone {
+    position: relative;
+}
+
+.campo input {
+    width: 100%;
+    padding: 13px 42px 13px 14px;
+    border: 1px solid #d7dce6;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #333;
+    background: #ffffff;
+}
+
+.campo input::placeholder {
+    color: #a3a9b7;
+}
+
+.campo input:focus {
+    outline: none;
+    border-color: #2fd4c9;
+}
+
+.campo .input-com-icone svg {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    stroke: #a3a9b7;
+    pointer-events: none;
+}
+
+/* ===== Botões ===== */
+.botoes {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.botoes button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.botoes button svg {
+    width: 16px;
+    height: 16px;
+}
+
+.btn-salvar {
+    background: #17265a;
+    color: #ffffff;
+    border: none;
+}
+
+.btn-salvar:hover {
+    background: #101c46;
+}
+
+.btn-salvar svg {
+    stroke: #ffffff;
+}
+
+.btn-voltar {
+    background: #ffffff;
+    color: #17265a;
+    border: 1px solid #d7dce6;
+}
+
+.btn-voltar:hover {
+    background: #f0f2f7;
+}
+
+.btn-voltar svg {
+    stroke: #17265a;
+}
+
+/* Responsivo */
+@media (max-width: 700px) {
+    .conteudo {
+        flex-direction: column;
+    }
+    .info-lateral {
+        border-right: none;
+        border-bottom: 1px solid #e2e6ee;
+    }
+}
+
