@@ -168,11 +168,15 @@ body{
 
     gap:30px;
 
+    flex-wrap:wrap;
+
 }
 
 .opcao-card{
 
     flex:1;
+
+    min-width:220px;
 
     padding:25px;
 
@@ -196,13 +200,25 @@ body{
 
 .candidatos{
 
-    background:linear-gradient(160deg,#1b2f6b,#2c4bd6);
+    background:linear-gradient(160deg,#17265a,#223875);
 
 }
 
 .vagas{
 
-    background:linear-gradient(160deg,#0f9c8f,#35d6c4);
+    background:linear-gradient(160deg,#189b90,#2fd4c9);
+
+}
+
+.questionarios{
+
+    background:linear-gradient(160deg,#17265a,#223875);
+
+}
+
+.ranking{
+
+    background:linear-gradient(160deg,#189b90,#2fd4c9);
 
 }
 

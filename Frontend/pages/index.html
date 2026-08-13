@@ -1,124 +1,112 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="Talent Match - Sistema de Recrutamento Inteligente para gestão de candidatos, vagas, questionários e ranking.">
+    <link rel="icon" href="../img/favicon.ico">
     <title>Talent Match</title>
-
     <link rel="stylesheet" href="../css/painel.css">
-
 </head>
 
 <body class="home-body">
 
 <div class="home-container">
 
-    <div class="home-icone">
+    <header>
+        <div class="home-icone" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M16 21v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path class="pessoa-teal" stroke-linecap="round" stroke-linejoin="round"
+                      d="M20 21v-2a4 4 0 00-3-3.87"/>
+                <path class="pessoa-teal" stroke-linecap="round" stroke-linejoin="round"
+                      d="M16 3.13a4 4 0 010 7.75"/>
+            </svg>
+        </div>
 
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2">
+        <h1 class="home-titulo">
+            Talent <span>Match</span>
+        </h1>
 
-            <path stroke-linecap="round" stroke-linejoin="round"
-                  d="M16 21v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2"/>
+        <p class="home-subtitulo">
+            Sistema de Recrutamento Inteligente
+        </p>
+    </header>
 
-            <circle cx="9" cy="7" r="4"/>
-
-            <path class="pessoa-teal" stroke-linecap="round" stroke-linejoin="round"
-                  d="M20 21v-2a4 4 0 00-3-3.87"/>
-
-            <path class="pessoa-teal" stroke-linecap="round" stroke-linejoin="round"
-                  d="M16 3.13a4 4 0 010 7.75"/>
-
-        </svg>
-
-    </div>
-
-    <h1 class="home-titulo">
-        Talent <span>Match</span>
-    </h1>
-
-    <p class="home-subtitulo">
-        Sistema de Recrutamento Inteligente
-    </p>
-
-    <div class="home-divisor">
-
+    <div class="home-divisor" aria-hidden="true">
         <div class="linha"></div>
-
         <div class="ponto"></div>
-
         <div class="linha"></div>
-
     </div>
 
-    <h2 class="home-boasvindas">
-        Bem-vindo(a) ao Talent Match
-    </h2>
+    <main>
+        <h2 class="home-boasvindas">
+            Bem-vindo(a) ao Talent Match
+        </h2>
 
-    <p class="home-texto">
-        Gerencie candidatos e vagas de forma rápida,
-        organizada e eficiente.
-    </p>
+        <p class="home-texto">
+            Gerencie candidatos, vagas e processos seletivos de forma
+            rápida, organizada e eficiente.
+        </p>
 
-    <div class="opcoes">
+        <div class="opcoes">
 
-        <div class="opcao-card candidatos">
-
-            <div class="opcao-icone">
-                👤
+            <div class="opcao-card candidatos">
+                <div class="opcao-icone" role="img" aria-label="Candidatos">👤</div>
+                <div class="opcao-titulo">Candidatos</div>
+                <div class="opcao-desc">
+                    Cadastre, consulte e acompanhe os candidatos.
+                </div>
+                <button type="button" class="btn-acessar" onclick="abrirCandidatos()">
+                    Acessar
+                </button>
             </div>
 
-            <div class="opcao-titulo">
-                Candidatos
+            <div class="opcao-card vagas">
+                <div class="opcao-icone" role="img" aria-label="Vagas">💼</div>
+                <div class="opcao-titulo">Vagas</div>
+                <div class="opcao-desc">
+                    Cadastre e administre todas as vagas disponíveis.
+                </div>
+                <button type="button" class="btn-acessar" onclick="abrirVagas()">
+                    Acessar
+                </button>
             </div>
 
-            <div class="opcao-desc">
-                Cadastre, consulte e acompanhe os candidatos.
+            <div class="opcao-card questionarios">
+                <div class="opcao-icone" role="img" aria-label="Questionário">📋</div>
+                <div class="opcao-titulo">Questionário</div>
+                <div class="opcao-desc">
+                    Monte e aplique questionários para os processos seletivos.
+                </div>
+                <button type="button" class="btn-acessar" onclick="abrirQuestionario()">
+                    Acessar
+                </button>
             </div>
 
-            <button class="btn-acessar"
-                    onclick="abrirCandidatos()">
-                Acessar
-            </button>
+            <div class="opcao-card ranking">
+                <div class="opcao-icone" role="img" aria-label="Ranking">🏆</div>
+                <div class="opcao-titulo">Ranking</div>
+                <div class="opcao-desc">
+                    Veja a pontuação e a classificação dos candidatos por vaga.
+                </div>
+                <button type="button" class="btn-acessar" onclick="abrirRanking()">
+                    Acessar
+                </button>
+            </div>
 
         </div>
+    </main>
 
-
-        <div class="opcao-card vagas">
-
-            <div class="opcao-icone">
-                💼
-            </div>
-
-            <div class="opcao-titulo">
-                Vagas
-            </div>
-
-            <div class="opcao-desc">
-                Cadastre e administre todas as vagas disponíveis.
-            </div>
-
-            <button class="btn-acessar"
-                    onclick="abrirVagas()">
-                Acessar
-            </button>
-
-        </div>
-
-    </div>
-
-    <div class="home-rodape">
-
+    <footer class="home-rodape">
         © 2026 Talent Match • Metroform
-
-    </div>
+    </footer>
 
 </div>
 
 <script src="../js/script.js"></script>
 
 </body>
-
 </html>
