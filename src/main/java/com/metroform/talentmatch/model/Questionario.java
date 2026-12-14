@@ -1,28 +1,40 @@
-package com.metroform.talentmatch.model;
+package com.talentmatch.controller;
 
-import jakarta.persistence.*;
+import com.talentmatch.model.Pergunta;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.ArrayList;
 import java.util.List;
+import java.util.concurrent.atomic.AtomicLong;
 
-@Entity
-@Table(name = "questionarios")
-public class Questionario {
+@RestController
+@RequestMapping("/api")
+@CrossOrigin(origins = "*")
+public class QuestionarioRankingController {
 
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+    private final List<Pergunta> perguntas = new ArrayList<>();
+    private final AtomicLong perguntaIdSeq = new AtomicLong(1);
 
-    @OneToOne
-    @JoinColumn(name = "vaga_id")
-    private Vaga vaga;
+    @GetMapping("/perguntas")
+    public List<Pergunta> listarPerguntas(@RequestParam(required = false) String vaga) {
+        if (vaga == null || vaga.isBlank()) {
+            return perguntas;
+        }
+        String filtro = vaga.trim().toLowerCase();
+        return perguntas.stream()
+                .filter(p -> p.getVaga() != null && p.getVaga().toLowerCase().contains(filtro))
+                .toList();
+    }
 
-    @OneToMany(mappedBy = "questionario", cascade = CascadeType.ALL)
-    private List<Pergunta> perguntas;
-
-    // Getters e Setters
-    public Long getId() { return id; }
-    public void setId(Long id) { this.id = id; }
-    public Vaga getVaga() { return vaga; }
-    public void setVaga(Vaga vaga) { this.vaga = vaga; }
-    public List<Pergunta> getPerguntas() { return perguntas; }
-    public void setPerguntas(List<Pergunta> perguntas) { this.perguntas = perguntas; }
+    @PostMapping("/perguntas")
+    public ResponseEntity<Pergunta> criarPergunta(@RequestBody Pergunta pergunta) {
+        pergunta.setId(perguntaIdSeq.getAndIncrement());
+        if (pergunta.getPeso() == null) {
+            pergunta.setPeso(10);
+        }
+        perguntas.add(pergunta);
+        return ResponseEntity.status(HttpStatus.CREATED).body(pergunta);
+    }
 }

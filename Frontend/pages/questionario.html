@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questionário • Talent Match</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="card">
+    <div class="topbar">
+        <div class="logo">
+            <h1>TALENT <span>MATCH</span></h1>
+        </div>
+        <a href="index.html" class="inicio">Início</a>
+    </div>
+
+    <div class="conteudo">
+        <div class="info-lateral">
+            <h2>Questionário</h2>
+            <p>Cadastre ou responda perguntas para avaliar candidatos por vaga.</p>
+        </div>
+
+        <div class="form-lateral">
+            <form id="form-questionario" onsubmit="event.preventDefault(); salvarPergunta();">
+                <div class="campo">
+                    <label for="pergunta-vaga">Vaga / Cargo</label>
+                    <input type="text" id="pergunta-vaga" placeholder="Ex: Desenvolvedor Java" required>
+                </div>
+
+                <div class="campo">
+                    <label for="pergunta-texto">Pergunta</label>
+                    <input type="text" id="pergunta-texto" placeholder="Digite a pergunta do questionário" required>
+                </div>
+
+                <div class="campo">
+                    <label for="pergunta-peso">Pontuação / Peso</label>
+                    <input type="number" id="pergunta-peso" min="1" max="100" value="10" required>
+                </div>
+
+                <div class="botoes">
+                    <button type="submit" class="btn-salvar">Salvar Pergunta</button>
+                    <button type="button" class="btn-voltar" onclick="sair()">Voltar ao Início</button>
+                </div>
+            </form>
+
+            <div id="lista-perguntas" style="margin-top: 24px;"></div>
+        </div>
+    </div>
+</div>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

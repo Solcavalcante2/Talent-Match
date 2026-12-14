@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Candidato • Talent Match</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="card">
+    <div class="topbar">
+        <div class="logo">
+            <h1>TALENT <span>MATCH</span></h1>
+        </div>
+        <a href="index.html" class="inicio">Início</a>
+    </div>
+
+    <div class="conteudo">
+        <div class="info-lateral">
+            <h2>Portal do Candidato</h2>
+            <p>Preencha seus dados para registrar seu interesse e falar direto no WhatsApp.</p>
+        </div>
+
+        <div class="form-lateral">
+            <form id="form-portal-candidato" onsubmit="event.preventDefault(); enviarCadastroLink();">
+                <div class="campo">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" placeholder="Digite seu nome completo" required>
+                </div>
+
+                <div class="campo">
+                    <label for="cpf">CPF</label>
+                    <input type="text" id="cpf" placeholder="Digite seu CPF" required>
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone / WhatsApp</label>
+                    <input type="text" id="telefone" placeholder="(11) 99999-9999" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="Digite seu e-mail" required>
+                </div>
+
+                <div class="campo">
+                    <label for="cargodesejado">Cargo Desejado</label>
+                    <input type="text" id="cargodesejado" placeholder="Ex: Auxiliar Administrativo" required>
+                </div>
+
+                <div class="botoes">
+                    <button type="submit" class="btn-salvar">Enviar e Gerar WhatsApp</button>
+                    <a id="btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer" class="btn-voltar" style="display:none;">
+                        Falar no WhatsApp
+                    </a>
+                    <button type="button" class="btn-voltar" onclick="sair()">Voltar ao Início</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

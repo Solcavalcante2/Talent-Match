@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administração • Talent Match</title>
+    <link rel="stylesheet" href="../css/painel.css">
+</head>
+<body class="home-body">
+
+<div class="home-container">
+    <header class="home-header">
+        <h1 class="home-titulo">Painel <span>Administrativo</span></h1>
+        <p class="home-subtitulo">Acompanhamento geral de candidatos, vagas, questionários e ranking</p>
+    </header>
+
+    <main>
+        <section class="opcoes" aria-label="Resumo administrativo">
+            <div class="opcao-card candidatos">
+                <div class="opcao-icone">👥</div>
+                <div class="opcao-titulo">Candidatos</div>
+                <div class="opcao-desc">Total cadastrados: <strong id="total-candidatos">0</strong></div>
+                <button type="button" class="btn-acessar" onclick="abrirCandidatos()">Gerenciar</button>
+            </div>
+
+            <div class="opcao-card vagas">
+                <div class="opcao-icone">💼</div>
+                <div class="opcao-titulo">Vagas</div>
+                <div class="opcao-desc">Total abertas: <strong id="total-vagas">0</strong></div>
+                <button type="button" class="btn-acessar" onclick="abrirVagas()">Gerenciar</button>
+            </div>
+
+            <div class="opcao-card questionarios">
+                <div class="opcao-icone">📋</div>
+                <div class="opcao-titulo">Questionários</div>
+                <div class="opcao-desc">Monte e aplique perguntas por vaga ou candidato.</div>
+                <button type="button" class="btn-acessar" onclick="abrirQuestionario()">Acessar</button>
+            </div>
+
+            <div class="opcao-card ranking">
+                <div class="opcao-icone">🏆</div>
+                <div class="opcao-titulo">Ranking</div>
+                <div class="opcao-desc">Acompanhe pontuação e classificação dos candidatos.</div>
+                <button type="button" class="btn-acessar" onclick="abrirRanking()">Ver Ranking</button>
+            </div>
+        </section>
+
+        <div class="botoes" style="margin-top: 28px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+            <button type="button" class="btn-acessar" style="max-width: 200px; background: #17265a;" onclick="abrirLogin()">
+                Entrar (Login)
+            </button>
+            <button type="button" class="btn-acessar" style="max-width: 200px; background: #6b7280;" onclick="sair()">
+                Sair para o Início
+            </button>
+        </div>
+    </main>
+
+    <footer class="home-rodape">
+        © 2026 Talent Match • Metroform
+    </footer>
+</div>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

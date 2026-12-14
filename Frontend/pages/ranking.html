@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranking • Talent Match</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="card">
+    <div class="topbar">
+        <div class="logo">
+            <h1>TALENT <span>MATCH</span></h1>
+        </div>
+        <a href="index.html" class="inicio">Início</a>
+    </div>
+
+    <div class="conteudo">
+        <div class="info-lateral">
+            <h2>Ranking de Candidatos</h2>
+            <p>Classificação e pontuação dos candidatos por vaga.</p>
+        </div>
+
+        <div class="form-lateral">
+            <div class="campo">
+                <label for="filtro-ranking-vaga">Filtrar por Vaga / Cargo</label>
+                <input type="text" id="filtro-ranking-vaga" placeholder="Digite o cargo ou vaga" oninput="carregarRanking(this.value)">
+            </div>
+
+            <div id="lista-ranking" style="margin-top: 20px;">
+                <p>Carregando classificação...</p>
+            </div>
+
+            <div class="botoes" style="margin-top: 24px;">
+                <button type="button" class="btn-voltar" onclick="sair()">Voltar ao Início</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="../js/script.js"></script>
+</body>
+</html>
